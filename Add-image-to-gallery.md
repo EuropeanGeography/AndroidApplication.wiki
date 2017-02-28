@@ -1,17 +1,18 @@
 All images are stored in `assets/countryphotos/<ISO 3166-1 alpha-2 country code>/` folder.
 
 1. Add image in folder mentioned above and rename it to `<highest_number + 1>.<image_extension>`
-1. Create `<highest_number + 1>.json` file:
+1. Create `<highest_number + 1>.json` file according [to schema](https://github.com/EuropeanGeography/AndroidApplication/blob/master/app/src/main/assets/countryphotos/metadata-schema.json):
 
     ```json
     {
-      "description_en": "Wallenstein Palace, seat of the Senate",
-      "description_cs": "Valdštejnský palác, sídlo senátu",
+      "description": {
+        "en": "Wallenstein Palace, seat of the Senate",
+        "cs": "Valdštejnský palác, sídlo senátu"
+      },
       "original_file": "WallensteinPalacePrague.jpg",
       "author": "",
-      "license": "CC0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:WallensteinPalacePrague.jpg",
-      "public_domain": true
+      "license": "CC PD",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WallensteinPalacePrague.jpg"
     }
     ```
 
