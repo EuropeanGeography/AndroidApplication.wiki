@@ -19,7 +19,7 @@ All images are stored in `assets/countryphotos/<ISO 3166-1 alpha-2 country code>
     ALWAYS fill following tags:
 
     * `author` field except cases when image is in public domain and author is not known
-    * `description_en`, for your language, you can optionally add description with `description_<ISO 639-1 language code>` tag.
+    * `description` with `en` for english, optionally, you can add description in your language for your language with `<ISO 639-1 language code>` tag.
     * `original_file` with original name of image
     * `license` with license abbreviation, usually `CC` followed by something, see [https://process.arts.ac.uk/content/creative-commons-license-abbreviation-keys](https://process.arts.ac.uk/content/creative-commons-license-abbreviation-keys) and license version. ie: `CC BY 3.0`
     * `source_url` with url to source image
